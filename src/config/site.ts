@@ -42,6 +42,17 @@ export const skills = [
 
 export const projects = [
   {
+    title: "Карточки товаров для WB и Ozon",
+    tag: "Marketplace · Инфографика и карточки",
+    category: "marketplace",
+    desc: "Упаковка карточек товаров для Wildberries и Ozon: обложка, инфографика, название с ключевыми словами и описание. Внутри — портфолио «до → после» на трёх демо-кейсах (сортер, сыворотка, термокружка), состав работ, сроки и стартовые цены от 990 ₽.",
+    tech: ["Инфографика", "Копирайтинг", "SEO-названия", "WB / Ozon"],
+    accent: "from-emerald-500 via-teal-500 to-lime-400",
+    image: "/portfolio/cards-cover.png",
+    href: "/cards/index.html",
+    link: "/cards/index.html",
+  },
+  {
     title: "IRON PEAK — премиальный фитнес-клуб",
     tag: "Website · Premium Fitness",
     category: "websites",
@@ -110,11 +121,12 @@ export const projects = [
 ] as const;
 
 export const services = [
-  { num: "01", title: "Website Development", desc: "Разработка современных сайтов с нуля: структура, frontend, адаптивность и motion.", icon: "monitor" },
-  { num: "02", title: "Landing Pages", desc: "Фокусные лендинги с сильной визуальной подачей, UX и понятным CTA.", icon: "target" },
-  { num: "03", title: "UI/UX Design", desc: "Интерфейсы, прототипы и визуальные системы, которые помогают продукту выглядеть цельно.", icon: "palette" },
-  { num: "04", title: "Website Redesign", desc: "Переработка устаревшего сайта: новая структура, визуал, responsive и интерактив.", icon: "refresh" },
-  { num: "05", title: "Interactive Web Experiences", desc: "Нестандартные digital experiences с motion, scroll-анимациями и микроинтеракциями.", icon: "sparkles" },
+  { num: "01", title: "Карточки товаров WB / Ozon", desc: "Обложка, инфографика, название с ключевыми словами и описание для Wildberries и Ozon. Демо-кейсы «до → после», срок 24–48 часов, старт от 990 ₽.", icon: "shopping-bag", href: "/cards/index.html" },
+  { num: "02", title: "Website Development", desc: "Разработка современных сайтов с нуля: структура, frontend, адаптивность и motion.", icon: "monitor", href: "#contact" },
+  { num: "03", title: "Landing Pages", desc: "Фокусные лендинги с сильной визуальной подачей, UX и понятным CTA.", icon: "target", href: "#contact" },
+  { num: "04", title: "UI/UX Design", desc: "Интерфейсы, прототипы и визуальные системы, которые помогают продукту выглядеть цельно.", icon: "palette", href: "#contact" },
+  { num: "05", title: "Website Redesign", desc: "Переработка устаревшего сайта: новая структура, визуал, responsive и интерактив.", icon: "refresh", href: "#contact" },
+  { num: "06", title: "Interactive Web Experiences", desc: "Нестандартные digital experiences с motion, scroll-анимациями и микроинтеракциями.", icon: "sparkles", href: "#contact" },
 ] as const;
 
 export const advantages = [

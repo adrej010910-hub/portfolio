@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     "разработка сайтов",
     "лендинги",
     "дизайн карточек маркетплейсов",
+    "карточки товаров",
+    "инфографика для маркетплейсов",
     "карточки Wildberries",
     "карточки Ozon",
     "веб-дизайнер",
@@ -44,11 +46,13 @@ export const metadata: Metadata = {
     title: `${siteConfig.name} — современные сайты и дизайн для маркетплейсов`,
     description: siteConfig.subheading,
     siteName: `${siteConfig.name} — Portfolio`,
+    images: [{ url: "/portfolio/cards-cover.png", width: 1600, height: 1000, alt: "Карточки товаров для WB и Ozon — демо-кейсы" }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} — веб-разработка и дизайн`,
     description: siteConfig.subheading,
+    images: ["/portfolio/cards-cover.png"],
   },
   robots: { index: true, follow: true },
 };
