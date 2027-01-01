@@ -42,6 +42,17 @@ export const skills = [
 
 export const projects = [
   {
+    title: "Снежный Барс — зоомагазин в Феодосии",
+    tag: "E-Commerce · Зоомагазин",
+    category: "websites",
+    desc: "Интернет-витрина зоомагазина «Снежный Барс» (barsikshop.ru): каталог на 2000+ товаров с фильтрами и живым поиском, корзина, избранное, регистрация и личный кабинет, подбор по питомцу, админ-панель и оформление заявок. Боевой проект в production.",
+    tech: ["HTML", "CSS", "JavaScript", "PHP / SQLite", "E-Commerce"],
+    accent: "from-emerald-600 via-green-600 to-lime-400",
+    image: "/portfolio/snezhny-bars.jpg",
+    href: "https://barsikshop.ru",
+    link: "https://barsikshop.ru",
+  },
+  {
     title: "Карточки товаров для WB и Ozon",
     tag: "Marketplace · Инфографика и карточки",
     category: "marketplace",

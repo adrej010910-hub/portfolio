@@ -37,7 +37,7 @@ export function Portfolio() {
               <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-cyan-400"><Sparkles className="h-4 w-4" /> Selected work</span>
               <h2 className="font-display mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">Работы, которые <span className="text-gradient">говорят сами</span></h2>
             </div>
-            <p className="max-w-md text-sm leading-relaxed text-slate-400">Сначала — карточки товаров для Wildberries и Ozon с демо-кейсами «до → после». Дальше — web-проекты с разными визуальными системами: от premium fitness и AI/SaaS до e-commerce, digital agency и fine dining.</p>
+            <p className="max-w-md text-sm leading-relaxed text-slate-400">Сначала — боевой интернет-магазин зоомагазина «Снежный Барс» (barsikshop.ru). Дальше — карточки товаров для Wildberries и Ozon и web-проекты с разными визуальными системами: от premium fitness и AI/SaaS до e-commerce, digital agency и fine dining.</p>
           </div>
         </Reveal>
 
