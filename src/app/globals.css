@@ -4,44 +4,44 @@
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
 
-  --color-ink: #1c1b18;
-  --color-ink-soft: #f1efe9;
-  --color-paper: #f6f4ef;
-  --color-muted: #64625b;
-  --color-line: #dedad0;
-  --color-brand: #23503b;
+  --color-ink: #f3f1eb;
+  --color-ink-soft: #161816;
+  --color-paper: #0b0c0b;
+  --color-muted: #9b988f;
+  --color-line: #262a26;
+  --color-brand: #c6e86e;
 }
 
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
-  background-color: #faf8f4;
+  background-color: #0b0c0b;
 }
 
 body {
-  /* Два фона, плавно переходящие друг в друга по мере прокрутки:
-     тёплый кремовый → мягкий шалфейный → кремовый → тёплый песочный */
-  background-color: #faf8f4;
+  /* Два тёмных фона, плавно переходящие друг в друга по мере прокрутки:
+     почти чёрный → глубокий тёмно-зелёный → чёрный → тёмный графит */
+  background-color: #0b0c0b;
   background-image: linear-gradient(
     180deg,
-    #faf8f4 0%,
-    #faf8f4 24%,
-    #e8efe1 48%,
-    #e8efe1 62%,
-    #f7f3ea 80%,
-    #efe9dc 100%
+    #0b0c0b 0%,
+    #0b0c0b 24%,
+    #12231a 48%,
+    #12231a 62%,
+    #0c0e0c 80%,
+    #12130f 100%
   );
   background-repeat: no-repeat;
   background-size: 100% 100%;
-  color: #1c1b18;
-  overflow-x: clip;
+  color: #f3f1eb;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 ::selection {
-  background: #23503b;
-  color: #ffffff;
+  background: #c6e86e;
+  color: #0b0c0b;
 }
 
 .container-x {
@@ -72,7 +72,7 @@ body {
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: #64625b;
+  color: #9b988f;
 }
 
 .btn-primary {
@@ -82,15 +82,15 @@ body {
   gap: 0.5rem;
   height: 3rem;
   padding-inline: 1.4rem;
-  border-radius: 0.375rem;
-  background: #23503b;
-  color: #ffffff;
+  border-radius: 0.5rem;
+  background: #f3f1eb;
+  color: #111310;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 700;
   transition: background-color 0.2s ease;
 }
 .btn-primary:hover {
-  background: #193b2a;
+  background: #c6e86e;
 }
 
 .btn-secondary {
@@ -100,27 +100,27 @@ body {
   gap: 0.5rem;
   height: 3rem;
   padding-inline: 1.4rem;
-  border-radius: 0.375rem;
-  border: 1px solid #c9c4b8;
+  border-radius: 0.5rem;
+  border: 1px solid #3a3f3a;
   background: transparent;
-  color: #1c1b18;
+  color: #f3f1eb;
   font-size: 0.9rem;
   font-weight: 600;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 .btn-secondary:hover {
-  border-color: #1c1b18;
-  background: #ffffff;
+  border-color: #c6e86e;
+  background: rgba(255, 255, 255, 0.05);
 }
 
-/* Совместимость со старыми подстраницами /projects/* */
+/* Совместимость со старыми подстраницами /projects/* (они изначально тёмные) */
 .glass,
 .glass-strong {
-  background: #ffffff;
-  border: 1px solid #dedad0;
+  background: #141614;
+  border: 1px solid #262a26;
 }
 .text-gradient {
-  color: #23503b;
+  color: #c6e86e;
 }
 .mesh-gradient {
   background-image: none;
