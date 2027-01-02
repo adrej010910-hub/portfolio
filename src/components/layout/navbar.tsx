@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -8,7 +8,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#dedad0] bg-[#f6f4ef]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-[#e5e1d7] bg-[#faf8f4]/95 backdrop-blur-sm">
       <div className="container-x flex h-16 items-center justify-between">
         <a href="#" className="text-[15px] font-bold tracking-tight text-[#1c1b18]">
           {siteConfig.name} <span className="font-normal text-[#64625b]">— портфолио</span>
@@ -29,14 +29,14 @@ export function Navbar() {
           type="button"
           onClick={() => setOpen(!open)}
           aria-label={open ? "Закрыть меню" : "Открыть меню"}
-          className="flex h-10 w-10 items-center justify-center rounded-md border border-[#dedad0] text-[#1c1b18] md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-md border border-[#e5e1d7] text-[#1c1b18] md:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {open && (
-        <nav className="border-t border-[#dedad0] bg-[#f6f4ef] px-5 py-4 md:hidden">
+        <nav className="border-t border-[#e5e1d7] bg-[#faf8f4] px-5 py-4 md:hidden">
           <div className="flex flex-col gap-3">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setOpen(false)} className="py-1 text-base font-medium text-[#1c1b18]">

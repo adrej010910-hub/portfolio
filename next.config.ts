@@ -7,12 +7,6 @@ const nextConfig: NextConfig = {
   output: isStaticExport ? "export" : undefined,
   images: {
     unoptimized: isStaticExport,
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com",
-      },
-    ],
   },
 };
 

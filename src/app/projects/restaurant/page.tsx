@@ -36,7 +36,7 @@ const MENU: Dish[] = [
     price: "3 800 ₽",
     description: "Мясо королевского краба, мусс из авокадо, соус юдзу и премиальная икра осетра.",
     tags: ["Chef Choice", "Seafood"],
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1544025162-d76694265947.jpg",
   },
   {
     id: "dish-2",
@@ -46,7 +46,7 @@ const MENU: Dish[] = [
     price: "7 900 ₽",
     description: "Японская мраморная говядина Вагю, пюре из пастернака и свежий черный трюфель из Пьемонта.",
     tags: ["Signature", "Gluten Free"],
-    image: "https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1558030006-450675393462.jpg",
   },
   {
     id: "dish-3",
@@ -56,7 +56,7 @@ const MENU: Dish[] = [
     price: "5 400 ₽",
     description: "Запеченный в морской соли дикий сибас, подается со спаржей на гриле и лимонным беарнезом.",
     tags: ["Seafood", "Fresh Catch"],
-    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1519708227418-c8fd9a32b7a2.jpg",
   },
   {
     id: "dish-4",
@@ -66,7 +66,7 @@ const MENU: Dish[] = [
     price: "14 500 ₽",
     description: "Авторское гастрономическое путешествие от шеф-повара Марка Дюбуа: гребешки, устрицы, омар и десерты.",
     tags: ["Tasting Menu", "Exclusive"],
-    image: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1550966871-3ed3cdb5ed0c.jpg",
   },
   {
     id: "dish-5",
@@ -76,7 +76,7 @@ const MENU: Dish[] = [
     price: "1 900 ₽",
     description: "Сфера из белого шоколада Valrhona, начинка из жидкой маракуйи, малиновое кули и пищевое золото 24K.",
     tags: ["Gold 24K", "Sweet"],
-    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1587314168485-3236d6710814.jpg",
   },
   {
     id: "dish-6",
@@ -86,7 +86,7 @@ const MENU: Dish[] = [
     price: "125 000 ₽",
     description: "Легендарное бордоское вино со сложным букетом спелой вишни, кедра, фиалки и шелковистыми танинами.",
     tags: ["Vintage 2015", "Sommelier Selection"],
-    image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1510812431401-41d2bd2722f3.jpg",
   },
 ];
 
@@ -120,7 +120,7 @@ export default function RestaurantPage() {
       {/* Hero Section */}
       <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden px-4 text-center">
         <img
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1920&auto=format&fit=crop"
+          src="/demo-photos/photo-1517248135467-4c7edcad34c4.jpg"
           alt="Fine Dining Restaurant interior"
           className="absolute inset-0 h-full w-full object-cover brightness-[0.3]"
         />

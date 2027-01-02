@@ -14,11 +14,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background-color: #f6f4ef;
+  background-color: #faf8f4;
   color: #1c1b18;
+  overflow-x: clip;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }

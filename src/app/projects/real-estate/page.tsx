@@ -50,11 +50,11 @@ const PROPERTIES: Property[] = [
     beds: 5,
     baths: 6,
     sqft: 680,
-    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1613977257363-707ba9348227.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop",
+      "/demo-photos/photo-1613977257363-707ba9348227.jpg",
+      "/demo-photos/photo-1600585154340-be6161a56a0c.jpg",
+      "/demo-photos/photo-1600607687939-ce8a6c25118c.jpg",
     ],
     description: "Панорамная вилла в приватном посёлке бизнес-класса с видом на заснеженные горные вершины. Инфинити-бассейн с подогревом, персональный SPA-комплекс и винный погреб.",
     features: ["Инфинити-бассейн", "SPA & Сауна", "Умный дом", "Вертолётная площадка", "Гараж на 4 авто"],
@@ -70,10 +70,10 @@ const PROPERTIES: Property[] = [
     beds: 4,
     baths: 4,
     sqft: 450,
-    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1512917774080-9991f1c4c750.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop",
+      "/demo-photos/photo-1512917774080-9991f1c4c750.jpg",
+      "/demo-photos/photo-1600210492486-724fe5c67fb0.jpg",
     ],
     description: "Двухуровневый пентхаус на 78-м этаже с круговым панорамным остеклением 360 градусов. Приватная терраса с зимним садом и персональным лифтом.",
     features: ["Вид 360° на столицу", "Приватный лифт", "Терраса с садом", "Консьерж 24/7", "Система очистки воздуха"],
@@ -89,10 +89,10 @@ const PROPERTIES: Property[] = [
     beds: 6,
     baths: 7,
     sqft: 890,
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1600596542815-ffad4c1539a9.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=1200&auto=format&fit=crop",
+      "/demo-photos/photo-1600596542815-ffad4c1539a9.jpg",
+      "/demo-photos/photo-1600566753376-12c8ab7fb75b.jpg",
     ],
     description: "Роскошная вилла на первой линии залива с собственным песчаным пляжем, причалом для яхты и ультрасовременной архитектурой от мирового бюро.",
     features: ["Частный пляж", "Причал для яхты", "Кинотеатр", "Ландшафтный сад", "Система безопасности Grade-A"],
@@ -108,10 +108,10 @@ const PROPERTIES: Property[] = [
     beds: 3,
     baths: 3,
     sqft: 280,
-    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1600607687920-4e2a09cf159d.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1200&auto=format&fit=crop",
+      "/demo-photos/photo-1600607687920-4e2a09cf159d.jpg",
+      "/demo-photos/photo-1600566753190-17f0baa2a6c3.jpg",
     ],
     description: "Просторные апартаменты в тихом экологичном районе Санкт-Петербурга с видом на парковый ансамбль и Малую Невку. Авторский дизайн-проект.",
     features: ["Вид на парк и воду", "Подземный паркинг", "Каминный зал", "Охрана 24/7", "Высота потолков 3.8м"],
@@ -169,7 +169,7 @@ export default function RealEstatePage() {
       <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden px-4 py-20">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920&auto=format&fit=crop"
+            src="/demo-photos/photo-1600585154340-be6161a56a0c.jpg"
             alt="Luxury Villa background"
             className="h-full w-full object-cover brightness-[0.35]"
           />
@@ -432,7 +432,7 @@ export default function RealEstatePage() {
 
             <div className="relative rounded-3xl border border-white/10 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"
+                src="/demo-photos/photo-1600607687939-ce8a6c25118c.jpg"
                 alt="Luxury interior"
                 className="h-full w-full object-cover"
               />

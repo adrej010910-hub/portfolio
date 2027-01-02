@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: "ru_RU",
     title: `${siteConfig.name} — портфолио разработчика`,
     description: siteConfig.subheading,
-    images: [{ url: "/portfolio/snezhny-bars.jpg", width: 1200, height: 630, alt: "Сайт зоомагазина «Снежный Барс»" }],
+    images: [{ url: "/portfolio/snezhny-bars-live.jpg", width: 1280, height: 630, alt: "Сайт зоомагазина «Снежный Барс»" }],
   },
   robots: { index: true, follow: true },
 };

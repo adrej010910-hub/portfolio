@@ -1,23 +1,27 @@
-import { siteConfig } from "@/config/site";
+import { skills, siteConfig } from "@/config/site";
 
 export function About() {
   return (
     <section id="about" className="section-padding">
-      <div className="container-x grid gap-10 lg:grid-cols-[1fr_1.4fr]">
-        <div>
-          <p className="eyebrow-plain">03 — Обо мне</p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Привет, я {siteConfig.name}</h2>
+      <div className="container-x max-w-4xl">
+        <h2 className="text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Обо мне</h2>
+        <div className="mt-6 space-y-4 text-base leading-8 text-[#3a3832]">
+          <p>
+            Я занимаюсь разработкой и дизайном сайтов. Люблю разбираться в задаче бизнеса: кому сайт нужен, что человек должен понять за первые пять секунд и как ему оставить заявку без лишних шагов.
+          </p>
+          <p>
+            Больше всего опыта в одном большом проекте — интернет-магазине «Снежный Барс». Там я наполнил каталог реальными товарами и фотографиями, настроил фильтры, корзину, личный кабинет покупателя и админ-панель, а затем перенёс всё на боевой хостинг с доменом, почтой и защищённым соединением.
+          </p>
         </div>
-        <div className="space-y-5 text-base leading-8 text-[#3a3832]">
-          <p>
-            Занимаюсь веб-разработкой и дизайном. Мне важно, чтобы сайт не просто красиво выглядел в макете, а решал конкретную задачу владельца: его нашли в поиске, на нём удобно выбрать товар и легко оставить заявку.
-          </p>
-          <p>
-            Последние месяцы много работал над сайтом зоомагазина «Снежный Барс» в Феодосии: сверстал каталог с фильтрами и поиском, загрузил фотографии и цены из прайса, сделал корзину, регистрацию, админ-панель для редактирования товаров и разместил всё это на реальном хостинге с доменом barsikshop.ru. Этот опыт научил меня доводить проект до конца, а не останавливаться на красивой главной странице.
-          </p>
-          <p className="text-sm text-[#64625b]">
-            {siteConfig.location} · {siteConfig.email}
-          </p>
+
+        <div className="mt-10 rounded-xl border border-[#e5e1d7] bg-white p-6">
+          <h3 className="text-sm font-semibold text-[#1c1b18]">Инструменты, с которыми работаю</h3>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {skills.map((s) => (
+              <span key={s} className="rounded-md bg-[#f3f0e8] px-3 py-1.5 text-sm text-[#3a3832]">{s}</span>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-[#64625b]">{siteConfig.location}</p>
         </div>
       </div>
     </section>

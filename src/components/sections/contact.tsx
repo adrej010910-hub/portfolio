@@ -2,33 +2,30 @@ import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 export function Contact() {
-  const contacts = [
-    { label: "Telegram", value: "@ShadowwLi — самый быстрый способ", href: siteConfig.telegram },
-    { label: "Электронная почта", value: siteConfig.email, href: `mailto:${siteConfig.email}` },
-    { label: "GitHub", value: "github.com/adrej010910-hub", href: siteConfig.github },
-  ];
-
   return (
-    <section id="contact" className="section-padding border-t border-[#dedad0] bg-white">
-      <div className="container-x grid gap-10 lg:grid-cols-[1fr_1.2fr]">
-        <div>
-          <p className="eyebrow-plain">04 — Контакты</p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Расскажите, что нужно сделать</h2>
-          <p className="mt-4 max-w-md text-base leading-7 text-[#4a4842]">
-            Можно коротко написать пару предложений о задаче и примерный срок — я отвечу, сколько это будет стоить и как лучше реализовать.
-          </p>
-        </div>
-
-        <div className="divide-y divide-[#eeece6] border-y border-[#eeece6]">
-          {contacts.map((c) => (
-            <a key={c.label} href={c.href} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-4 py-5">
-              <div>
-                <p className="text-xs font-medium uppercase tracking-wider text-[#64625b]">{c.label}</p>
-                <p className="mt-1 text-base font-semibold text-[#1c1b18] group-hover:text-[#23503b] sm:text-lg">{c.value}</p>
-              </div>
-              <ArrowUpRight className="h-5 w-5 shrink-0 text-[#64625b] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#23503b]" />
-            </a>
-          ))}
+    <section id="contact" className="pb-16 pt-4 md:pb-24">
+      <div className="container-x">
+        <div className="rounded-2xl bg-[#23503b] px-6 py-10 text-white sm:px-10 sm:py-12">
+          <div className="grid items-center gap-8 lg:grid-cols-[1.3fr_1fr]">
+            <div className="min-w-0">
+              <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Контакты</h2>
+              <p className="mt-4 max-w-xl text-base leading-7 text-white/85 sm:text-lg">
+                Расскажите пару слов о задаче — например, «нужен сайт для сервиса по ремонту» или «нужно 10 карточек для Ozon». Я отвечу лично, подскажу по срокам и цене.
+              </p>
+            </div>
+            <div className="flex min-w-0 flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
+              <a href={siteConfig.telegram} target="_blank" rel="noopener noreferrer" className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-white px-5 py-3.5 text-sm font-semibold text-[#193b2a] transition-colors hover:bg-[#f3f0e8]">
+                Telegram · @ShadowwLi <ArrowUpRight className="h-4 w-4 shrink-0" />
+              </a>
+              <a href={`mailto:${siteConfig.email}`} className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg border border-white/35 px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                Написать на почту
+              </a>
+            </div>
+          </div>
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/15 pt-6 text-sm text-white/75">
+            <span className="break-all">{siteConfig.email}</span>
+            <a href={siteConfig.github} target="_blank" rel="noopener noreferrer" className="hover:text-white hover:underline">GitHub — github.com/adrej010910-hub</a>
+          </div>
         </div>
       </div>
     </section>

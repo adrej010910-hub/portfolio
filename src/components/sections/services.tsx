@@ -1,23 +1,26 @@
 import { ArrowUpRight } from "lucide-react";
-import { services } from "@/config/site";
+import { services, siteConfig } from "@/config/site";
 
 export function Services() {
   return (
-    <section id="services" className="section-padding border-y border-[#dedad0] bg-[#efece5]">
+    <section id="services" className="section-padding border-y border-[#e5e1d7] bg-[#f3f0e8]">
       <div className="container-x">
-        <p className="eyebrow-plain">02 — Услуги</p>
-        <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Чем могу помочь</h2>
+        <div className="max-w-2xl">
+          <h2 className="text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Услуги</h2>
+          <p className="mt-3 text-base leading-7 text-[#64625b]">
+            Помогу на любом этапе: от идеи и первого макета до готового сайта на вашем домене. Стоимость зависит от объёма работ — напишите, и мы быстро прикинем бюджет.
+          </p>
+        </div>
 
-        <div className="mt-10 divide-y divide-[#d5d0c5] border-y border-[#d5d0c5]">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2">
           {services.map((service) => (
-            <div key={service.num} className="grid gap-4 py-7 sm:grid-cols-[64px_1fr_auto] sm:items-start sm:gap-8">
-              <span className="text-sm font-semibold text-[#64625b]">{service.num}</span>
-              <div className="max-w-2xl">
-                <h3 className="text-xl font-semibold tracking-tight text-[#1c1b18]">{service.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#4a4842] sm:text-base">{service.desc}</p>
+            <div key={service.title} className="flex min-w-0 flex-col justify-between rounded-xl border border-[#e0dcd1] bg-white p-6 sm:p-7">
+              <div>
+                <h3 className="text-lg font-bold leading-snug text-[#1c1b18] sm:text-xl">{service.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-[#4a4842] sm:text-[15px] sm:leading-7">{service.desc}</p>
               </div>
-              <a href={service.href} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#23503b] hover:underline sm:mt-1">
-                Обсудить <ArrowUpRight className="h-4 w-4" />
+              <a href={siteConfig.telegram} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#23503b] hover:underline">
+                Обсудить в Telegram <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
           ))}

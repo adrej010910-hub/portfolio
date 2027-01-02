@@ -37,7 +37,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Верхняя одежда",
     price: 89000,
     priceFormatted: "89 000 ₽",
-    image: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1539533018447-63fcce2678e3.jpg",
     description: "Премиальное пальто свободного кроя из 100% итальянского кашемира. Ручная отделка швов, шелковая подкладка и глубокий бежевый оттенок.",
     colors: ["Бежевый", "Черный", "Экри"],
     sizes: ["XS", "S", "M", "L"],
@@ -49,7 +49,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Платья",
     price: 45000,
     priceFormatted: "45 000 ₽",
-    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1595777457583-95e059d581b8.jpg",
     description: "Лаконичное вечернее платье из натурального шелка mulberry с изящным вырезом на спине и плавным драпирующимся силуэтом.",
     colors: ["Глубокий черный", "Шампань"],
     sizes: ["XS", "S", "M"],
@@ -61,7 +61,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Трикотаж",
     price: 32000,
     priceFormatted: "32 000 ₽",
-    image: "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1576995853123-5a10305d93c0.jpg",
     description: "Уютный свитер крупной вязки из тончайшей шерсти мериноса. Идеальная базовая вещь для капсульного гардероба.",
     colors: ["Молочный", "Графит", "Песочный"],
     sizes: ["S", "M", "L"],
@@ -73,7 +73,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Аксессуары",
     price: 58000,
     priceFormatted: "58 000 ₽",
-    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1584917865442-de89df76afd3.jpg",
     description: "Архитектурная сумка из гладкой телячьей кожи с латунной фурнитурой и замшевым внутренним отделением.",
     colors: ["Шоколадный", "Черный"],
     sizes: ["One Size"],
@@ -85,7 +85,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Верхняя одежда",
     price: 64000,
     priceFormatted: "64 000 ₽",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1515886657613-9f3515b0c78f.jpg",
     description: "Двубортный жакет с акцентными плечами из фактурной шерсти. Вдохновлен мужским кроем haute couture.",
     colors: ["Темно-синий", "Черный"],
     sizes: ["XS", "S", "M", "L"],
@@ -97,7 +97,7 @@ const PRODUCTS: Product[] = [
     categoryLabel: "Аксессуары",
     price: 18000,
     priceFormatted: "18 000 ₽",
-    image: "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?q=80&w=1200&auto=format&fit=crop",
+    image: "/demo-photos/photo-1601924994987-69e26d50dc26.jpg",
     description: "Платок из натурального шелкового твила с ручной обработкой края и авторским принтом.",
     colors: ["Золотой / Охра"],
     sizes: ["One Size"],
@@ -216,7 +216,7 @@ export default function FashionStorePage() {
       {/* Hero Banner */}
       <section className="relative flex min-h-[80vh] items-center justify-center overflow-hidden px-4">
         <img
-          src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crop"
+          src="/demo-photos/photo-1490481651871-ab68de25d43d.jpg"
           alt="Fashion editorial background"
           className="absolute inset-0 h-full w-full object-cover brightness-[0.4]"
         />
@@ -482,7 +482,7 @@ export default function FashionStorePage() {
             </div>
             <div className="aspect-[16/10] overflow-hidden rounded-3xl">
               <img
-                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop"
+                src="/demo-photos/photo-1441986300917-64674bd600d8.jpg"
                 alt="Aura studio atelier"
                 className="h-full w-full object-cover"
               />
