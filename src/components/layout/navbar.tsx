@@ -8,7 +8,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#e5e1d7] bg-[#faf8f4]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-[#e5e1d7] bg-[#faf8f4]/90 backdrop-blur-md">
       <div className="container-x flex h-16 items-center justify-between">
         <a href="#" className="text-[15px] font-bold tracking-tight text-[#1c1b18]">
           {siteConfig.name} <span className="font-normal text-[#64625b]">— портфолио</span>

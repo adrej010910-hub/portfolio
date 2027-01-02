@@ -3,7 +3,7 @@ import { services, siteConfig } from "@/config/site";
 
 export function Services() {
   return (
-    <section id="services" className="section-padding border-y border-[#e5e1d7] bg-[#f3f0e8]">
+    <section id="services" className="section-padding border-y border-[#e5e1d7]">
       <div className="container-x">
         <div className="max-w-2xl">
           <h2 className="text-3xl font-bold tracking-tight text-[#1c1b18] sm:text-4xl">Услуги</h2>

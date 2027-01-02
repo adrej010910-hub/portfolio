@@ -15,10 +15,24 @@
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
+  background-color: #faf8f4;
 }
 
 body {
+  /* Два фона, плавно переходящие друг в друга по мере прокрутки:
+     тёплый кремовый → мягкий шалфейный → кремовый → тёплый песочный */
   background-color: #faf8f4;
+  background-image: linear-gradient(
+    180deg,
+    #faf8f4 0%,
+    #faf8f4 24%,
+    #e8efe1 48%,
+    #e8efe1 62%,
+    #f7f3ea 80%,
+    #efe9dc 100%
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
   color: #1c1b18;
   overflow-x: clip;
   font-family: var(--font-sans);
